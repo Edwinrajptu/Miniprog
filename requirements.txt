@@ -1,0 +1,4 @@
+selenium==4.15.2
+webdriver-manager==4.0.1
+BeautifulSoup4~=4.12.2
+bs4==0.0.1
